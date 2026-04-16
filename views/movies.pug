@@ -1,0 +1,14 @@
+html 
+    head 
+        title Movies 
+    body 
+        h1 Movies
+        ul(style={display:"flex","flex-Wrap":"wrap"})
+            each val in movies 
+                li(style={width:"350px","list-style":"none",margin:"20px"})                                       
+                    img(src=val.imageUrl ,style={height:"300px"})
+                    h1=val.title
+        a(href=`/displayMovies/${startIndex-endIndex}/${endIndex}`) previous 
+        br
+        a(href=`/displayMovies/${startIndex+endIndex}/${endIndex}`)  next
+                   
