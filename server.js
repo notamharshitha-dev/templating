@@ -30,7 +30,7 @@ app.post("/loginTodos",(req,res)=>{
   
 })
 app.get("/home",(req,res)=>{
-  res.send("In index page")
+  res.send({"msg":"in INdex Page"})
 })
 app.get("/displayName/:name",(req,res)=>{
   res.render("displayName",{"name":req.params.name})
