@@ -1,0 +1,19 @@
+[
+    {
+        "username":"harshitha",
+        "password":"123"
+    },
+    {
+        "username":"haripriya",
+        "password":"123"
+    },
+    {
+        "username":"tharon",
+        "password":"123"
+    },
+    {
+        "username":"adithya",
+        "password":"123"
+    }
+
+]
